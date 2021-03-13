@@ -20,9 +20,11 @@ StormAsset is a Blender addon to instantiate procedural assets of any type
 * Exclude tool - To exclude assets and all relative objects 
 
 ## How it works
+The asset instatiator works in conjunction with external .blend files which must be located in the same path as configured in the addon preferences. These files define the assets, which must follow rules of nomenclature and hierarchy so that the instantiator can copy, randomize and distribute then
 
 ## Documentation
-
+[How to instantiate](https://github.com/stormteller3d/stormasset/wiki/How-to-instantiate)
+[How to create assets](https://github.com/stormteller3d/stormasset/wiki/How-to-create-a-new-asset)
 
 ## Bugs
 If you have any issue, can help reporting here:
