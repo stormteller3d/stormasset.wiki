@@ -23,11 +23,20 @@ StormAsset is a Blender addon to instantiate procedural assets of any type
 
 ## Documentation
 
+
 ## Bugs
 If you have any issue, can help reporting here:
 https://github.com/stormteller3d/stormasset/issues
 
 ## Future features
+* Random groups
+* Random clusters
+* Dynamic arrays
+* Set parent option
+* Global controls and arrays
+* Bake geometry and texture
+* Snap to ground
+* Special controls and arrays
 
 ## Credits
 This addon was only possible thanks to all the positive feedback I received from the blender community on reddit, with a book generator.
