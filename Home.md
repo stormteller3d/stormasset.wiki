@@ -12,6 +12,7 @@ StormAsset is a Blender addon to instantiate procedural assets of any type
 * Random properties - A tool to instantiate unique assets with just one click
 * Random mixer - Mix between a default and randomized propertie
 * Copies - 
+* Arrays - Guides to distribute assets with different spreading rules
 
 
 ## Bugs
