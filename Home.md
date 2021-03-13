@@ -1,5 +1,3 @@
-## Home
-
 # **StormAsset**
 
 **Beta version**
