@@ -8,6 +8,7 @@ Below are some rules that guarantee the recognition of an asset by the instantia
 * The assets used must be saved in the directory defined by add-on preferences
 * Objects must be within collections named `STORMASSET_type`, following the corresponding type
 * Procedural generation can be done through modifiers (including geometry nodes), transformations, constraints and any other properties that can be passed by drivers
+* The asset file must start with `STORMASSET_`
 
 
 # 
