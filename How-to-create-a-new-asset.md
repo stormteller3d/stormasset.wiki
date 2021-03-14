@@ -34,5 +34,5 @@ Objects used in the instantiator to create subsequent assets. Can be randomized.
 **Important**: Currently, there is a limitation of four arrays per asset
 
 ### RandomMin and RandomMax
-They must be used to impose limits on the randomization of controls, roots and arrays. They must have the same custom properties as the objects to be randomized. The instantiator will look for these objects for the smallest and largest values of transformation and custom properties. Must have the prefix `randomMin` and `randomMax `, followed by the name of relative object and be within the collection `STORMASSET_randomMin` and `STORMASSET_randomMax`. Example of name `randomMin.control`
+They must be used to impose limits on the randomization of controls, roots and arrays. They must have the same custom properties as the objects to be randomized. The instantiator will look for the smallest and largest values of transformation and custom properties. Must have the prefix `randomMin` and `randomMax `, followed by the name of relative object and be within the collection `STORMASSET_randomMin` and `STORMASSET_randomMax`. Example of name `randomMin.control`
 
