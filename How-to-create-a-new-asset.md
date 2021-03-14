@@ -1,1 +1,1 @@
-saas
+This page lists some rules that guarantee the recognition of an asset by the instantiator.
