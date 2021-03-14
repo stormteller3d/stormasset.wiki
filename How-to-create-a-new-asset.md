@@ -28,7 +28,8 @@ Controls must be used to change the modifiers of meshes, transformations, constr
 
 ### Root
 Single object, it must be the main object of the hierarchy. It can be randomized. Useful for randomizing asset transformations. Must have the prefix `root` and be within the collection `STORMASSET_root`
-**Important**: Even randomRoot must be a root child
+
+**Important**: Even random root object must be a root child
 
 ### Array
 Objects used in the instantiator to create subsequent assets. Must have the prefix `array` and be within the collection `STORMASSET_array`.
