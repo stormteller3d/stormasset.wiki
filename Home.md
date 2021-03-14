@@ -1,4 +1,6 @@
 # **StormAsset Instantiator** 📚📖📒 📕 📗 📘
+![Capa](https://user-images.githubusercontent.com/80597696/111057953-e5fe1a80-8469-11eb-8d73-7adef7ee79fd.png)
+
 StormAsset is a Blender addon to instantiate procedural assets of any type
 
 
