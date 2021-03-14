@@ -8,20 +8,20 @@ StormAsset is a Blender addon to instantiate procedural assets of any type
 ## Installation
 1. To install you'll need a zip file from [Gumroad](https://gumroad.com/stormteller3d)
 2. Inside Blender, go to:
-    * Edit > Preferences > Add-ons > **Install** button. Found the downloaded zip
+    * Edit > Preferences > Add-ons > **Install** button. Find the downloaded zip
 3. By default the addon locates assets inside the installed folder. If you have your own directory, choose the **Change path** button or write the new directory.
 4. The addon is ready to be used
 
 ## Features
 * Random properties - A tool to set unique assets with just one click
-* Random mixer - Mix between a default and randomized propertie
+* Random mixer - Mix between a default and randomized properties
 * Copies - Spread as many assets as you want
 * Arrays - Guides to distribute assets with different spreading rules
-* Replicate tool - To copy a asset wit specif configuration
+* Replicate tool - To copy an asset wit specif configuration
 * Exclude tool - To exclude assets and all relative objects 
 
 ## How it works
-The asset instatiator works in conjunction with external .blend files which must be located in the same path as configured in the addon preferences. These files define the assets, which must follow rules of nomenclature and hierarchy so that the instantiator can copy, randomize and distribute then
+The asset instantiator works in conjunction with external .blend files which must be located in the same path as configured in the addon preferences. These files define the assets, which must follow rules of nomenclature and hierarchy so that the instantiator can copy, randomize and distribute them
 
 ## Documentation
 [How to instantiate](https://github.com/stormteller3d/stormasset/wiki/How-to-instantiate)
@@ -43,7 +43,7 @@ https://github.com/stormteller3d/stormasset/issues
 * Special controls and arrays
 
 ## Credits
-This addon was only possible thanks to all the positive feedback I received from the [blender community on reddit](https://www.reddit.com/r/blender/comments/lg4iym/simple_book_generator_procedural_trying_something/), with a book generator.
+This addon was only possible thanks to all the positive feedback I received from the [Blender community on Reddit](https://www.reddit.com/r/blender/comments/lg4iym/simple_book_generator_procedural_trying_something/), with a book generator.
 Special thanks to:
 
 [@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this times 🦋
