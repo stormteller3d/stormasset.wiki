@@ -3,7 +3,7 @@ StormAsset is a Blender addon to instantiate procedural assets of any type
 
 
 
-**Current version**: 0.1.22 **[Beta]**
+**Important:** Current version in Beta (0.1.22)
 
 ## Installation
 1. To install you'll need a zip file from [Gumroad](https://gumroad.com/stormteller3d)
