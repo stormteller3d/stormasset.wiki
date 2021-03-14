@@ -41,10 +41,12 @@ https://github.com/stormteller3d/stormasset/issues
 * Random clusters
 * Dynamic arrays
 * Set parent option
-* Global controls and arrays
+* Copy properties
+* Global controls
 * Bake geometry and texture
 * Snap to ground
-* Special controls and arrays
+* Special arrays
+* Reload
 
 ## Credits
 This addon was only possible thanks to all the positive feedback I received from the [Blender community on Reddit](https://www.reddit.com/r/blender/comments/lg4iym/simple_book_generator_procedural_trying_something/), with a book generator.
