@@ -14,3 +14,16 @@ Instantiating an asset you will see the following panel. It will show selection 
 * _Arrays_: These checkboxes define which arrays should be used for spreading. At least one array must be selected
 * _Check collision_: Remove arrays from spread solution that are very close to each other, with radius search based on the _Bounds_ option
 * _Bounds_: Limit used in the _Check collision_. This value cannot remove all arrays
+
+## Replicate and Exclude
+By default, two shortcuts are installed with the addon, Replicate and Exclude. It can be changed in the preferences of the addon
+
+### Replicate
+_Default (Ctrl + D)_
+
+Copy selected assets
+
+### Exclude
+_Default (Ctrl + X)_
+
+Remove selected asset and relative objects
