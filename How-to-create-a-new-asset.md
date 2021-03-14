@@ -33,6 +33,7 @@ Single object, it must be the main object of the hierarchy. It can be randomized
 Objects used in the instantiator to create subsequent assets. Must have the prefix `array` and be within the collection `STORMASSET_array`.
 
 **Important**: Currently, there is a limitation of four arrays per asset
+
 **Important**: Array randomization is not yet supported
 
 ### RandomMin and RandomMax
