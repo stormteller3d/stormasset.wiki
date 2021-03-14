@@ -1,4 +1,4 @@
-# **StormAsset Instantiator**
+# **StormAsset Instantiator** 📚📖📒 📕 📗 📘
 StormAsset is a Blender addon to instantiate procedural assets of any type
 
 
@@ -43,5 +43,21 @@ https://github.com/stormteller3d/stormasset/issues
 * Special controls and arrays
 
 ## Credits
-This addon was only possible thanks to all the positive feedback I received from the blender community on reddit, with a book generator.
+This addon was only possible thanks to all the positive feedback I received from the [blender community on reddit](https://www.reddit.com/r/blender/comments/lg4iym/simple_book_generator_procedural_trying_something/), with a book generator.
 Special thanks to:
+
+[@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this times 🦋
+
+[@_antimatt](https://twitter.com/_antimatt) for be a good friend and beta tester 🤙🏽
+
+[u/DynaDynasty](https://www.reddit.com/user/DynaDynasty/) for believing in the authenticity of my coins 💰
+
+[u/dnew](https://www.reddit.com/user/dnew/) for showing me some cool codes 👨‍💻
+
+[u/Shantarli](https://www.reddit.com/user/Shantarli/) for having a good conversation about procedural stuffs 🏠 🏡 🏘
+
+[@Erisdraw3D](twitter.com/@Erisdraw3D) for inspiring me and always be cool 🐌
+# 
+Authored and maintained by 
+
+Twitter [@stormteller3d](https://twitter.com/stormteller3d) email stormteller3d@protonmail.com
