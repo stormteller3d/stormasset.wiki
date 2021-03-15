@@ -54,7 +54,6 @@ Special thanks to:
 
 [@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this times 🦋
 
-[@_antimatt](https://twitter.com/_antimatt) for be a good friend and beta tester 🤙🏽
 
 [u/DynaDynasty](https://www.reddit.com/user/DynaDynasty/) for believing in the authenticity of my coins 💰
 
@@ -64,6 +63,6 @@ Special thanks to:
 
 [@Erisdraw3D](twitter.com/@Erisdraw3D) for inspiring me and always be cool 🐌
 # 
-Authored and maintained by 
+Authored and maintained by StormTeller3D
 
-Twitter [@stormteller3d](https://twitter.com/stormteller3d) email stormteller3d@protonmail.com
+Twitter [@stormteller3d](https://twitter.com/stormteller3d), Gumroad [Stormteller3D](https://gumroad.com/stormteller3d), Email stormteller3d@protonmail.com 
