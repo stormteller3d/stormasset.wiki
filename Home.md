@@ -43,6 +43,7 @@ https://github.com/stormteller3d/stormasset/issues
 * Set parent option
 * Copy properties
 * Global controls
+* New interface
 * Bake geometry and texture
 * Snap to ground
 * Special arrays
