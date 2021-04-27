@@ -1,5 +1,3 @@
-# **FAQ**
-
 ### Why can I only edit the controls?
 This is a temporary solution to maintain the procedural logic of each asset and thus avoid many objects visible in your scene. In the future, some simple buttons will be displayed to convert your procedural objects into non-procedural ones, they will be bake geometry and bake materials
 
