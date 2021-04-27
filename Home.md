@@ -32,6 +32,8 @@ The asset instantiator works in conjunction with external .blend files which mus
 
 [How to create assets](https://github.com/stormteller3d/stormasset/wiki/How-to-create-a-new-asset)
 
+[FAQ](https://github.com/stormteller3d/stormasset/wiki/FAQ)
+
 ## Bugs
 If you have any issue, you can help reporting here:
 https://github.com/stormteller3d/stormasset/issues
