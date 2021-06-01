@@ -21,6 +21,7 @@ Current version (0.1.3)
 * Random mixer - Mix between a default and randomized properties
 * Copies - Spread as many assets as you want
 * Arrays - Guides to distribute assets with different spreading rules
+* Dynamic arrays - Distributes assets with reference to neighbor modifications 
 * Replicate tool - To copy an asset wit specific configuration
 * Exclude tool - To exclude assets and all relative objects 
 
