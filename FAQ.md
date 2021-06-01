@@ -13,4 +13,4 @@ The objects behind each asset are still linked to the main file, an external fil
 * [Display the meshes](https://github.com/stormteller3d/stormasset/wiki/_new#why-can-i-only-edit-the-controls)
 * Unlink the meshes through Object Data Properties and Material Properties
 
-![](https://user-images.githubusercontent.com/80597696/116273845-7d88a580-a758-11eb-8ac9-979d1d1b1723.png)
+![](https://user-images.githubusercontent.com/80597696/120270289-bba94580-c27f-11eb-9363-75c17a4f272a.png)
