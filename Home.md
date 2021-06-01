@@ -56,7 +56,7 @@ https://github.com/stormteller3d/stormasset/issues
 This addon was only possible thanks to all the positive feedback I received from the [Blender community on Reddit](https://www.reddit.com/r/blender/comments/lg4iym/simple_book_generator_procedural_trying_something/), with a book generator.
 Special thanks to:
 
-[@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this times 🦋
+[@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this time 🦋
 
 [@_antimatt](https://twitter.com/_antimatt) for testing my addon and being a good friend  🤙
 
@@ -70,7 +70,7 @@ Special thanks to:
 
 [@Erisdraw3D](twitter.com/@Erisdraw3D) for inspiring me and always be cool 🐌
 
-[u/ll-ll-ll-ll-ll-ll](https://www.reddit.com/user/ll-ll-ll-ll-ll-ll) for being a beta tester and help me a lot with feedbacks 👾
+[u/ll-ll-ll-ll-ll-ll](https://www.reddit.com/user/ll-ll-ll-ll-ll-ll) for being a beta tester and help me a lot with feedback 👾
 
 [u/HumanishDevil](https://www.reddit.com/user/HumanishDevil) for being a beta tester and asking me for more baked clays 🏺
 
