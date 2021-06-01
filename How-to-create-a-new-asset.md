@@ -9,7 +9,10 @@ Below are some rules that guarantee the recognition of an asset by the instantia
 * Objects must be within collections named `STORMASSET_type`, following the corresponding type
 * Procedural generation can be done through modifiers (including geometry nodes), transformations, constraints and any other properties that can be passed by drivers
 * The asset file must start with `STORMASSET_`
+* Animated assets are linked considering frame 0 as neutral 
+* Bones are not yet supported 
 * The sample asset file use UvWarp modifier to pass parameters to shaders
+* Inside the assets folder, you will see a .blend file called STORMASSET_emptyScene, this file already has the separation of collections to facilitate asset creation 
 
 
 # 
