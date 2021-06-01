@@ -60,7 +60,7 @@ Special thanks to:
 
 [@_antimatt](https://twitter.com/_antimatt) for testing my addon and being a good friend  🤙
 
-[@notahazard](https://twitter.com/notahazard) for testing my addon and be best than google translate 🎌
+[@notahazard](https://twitter.com/notahazard) for testing my addon and being best than google translate 🎌
 
 [u/DynaDynasty](https://www.reddit.com/user/DynaDynasty/) for believing in the authenticity of my coins 💰
 
