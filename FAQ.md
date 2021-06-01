@@ -9,7 +9,7 @@ However, if you still want to see all the objects behind the asset, you can disp
 ### How do I edit the nodes and meshes of the instantiated assets? 
 The objects behind each asset are still linked to the main file, an external file in the same folder where the addon was installed. Therefore, you have two ways to make specific modifications to meshes or materials
 1. Editing the asset file and then return to your scene
-1. Convert meshes and/or materials into local data-block 
+1. Convert meshes and/or materials into local data-block, for this option, follow the steps below 
 * [Display the meshes](https://github.com/stormteller3d/stormasset/wiki/_new#why-can-i-only-edit-the-controls)
 * Unlink the meshes through Object Data Properties and Material Properties
 
