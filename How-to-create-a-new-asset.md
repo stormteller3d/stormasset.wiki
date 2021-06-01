@@ -9,6 +9,7 @@ Below are some rules that guarantee the recognition of an asset by the instantia
 * Objects must be within collections named `STORMASSET_type`, following the corresponding type
 * Procedural generation can be done through modifiers (including geometry nodes), transformations, constraints and any other properties that can be passed by drivers
 * The asset file must start with `STORMASSET_`
+* The sample asset file use UvWarp modifier to pass parameters to shaders
 
 
 # 
