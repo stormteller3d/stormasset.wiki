@@ -17,7 +17,7 @@ Current version (0.1.3)
 4. The addon is ready to be used
 
 ## Features
-* Random properties - A tool to set unique assets with just one click
+* Random parameters- A tool to set unique assets with just one click
 * Random mixer - Mix between a default and randomized properties
 * Copies - Spread as many assets as you want
 * Arrays - Guides to distribute assets with different spreading rules
