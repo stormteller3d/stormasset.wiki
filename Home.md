@@ -5,7 +5,7 @@ StormAsset Instantiator is a Blender addon to instantiate parametric assets of a
 
 
 
-Current version (0.1.3)
+Current version (1.1.3)
 
 **For Blender 2.8x and Blender 2.9x**
 
