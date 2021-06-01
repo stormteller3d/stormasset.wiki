@@ -22,7 +22,7 @@ Current version (1.1.3)
 * Copies - Spread as many assets as you want
 * Arrays - Guides to distribute assets with different spreading rules
 * Dynamic arrays - Distributes assets with reference to neighbor modifications 
-* Replicate tool - To copy an asset wit specific configuration
+* Replicate tool - To copy an asset with specific configuration
 * Exclude tool - To exclude assets and all relative objects 
 
 ## How it works
