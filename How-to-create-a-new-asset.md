@@ -30,14 +30,12 @@ Controls must be used to change the modifiers of meshes, transformations, constr
 ### Root
 Single object, it must be the main object of the hierarchy. It can be randomized. Useful for randomizing asset transformations. Must have the prefix `root` and be within the collection `STORMASSET_root`
 
-**Important**: Even random root object must be a root child
-
 ### Array
 Objects used in the instantiator to create subsequent assets. Must have the prefix `array` and be within the collection `STORMASSET_array`.
 
 **Important**: Currently, there is a limitation of four arrays per asset
 
-**Important**: Array randomization is not yet supported
+**Important**: Arrays don't follow root randomization
 
 ### RandomMin and RandomMax
 They must be used to impose limits on the randomization of controls, roots and arrays. They must have the same custom properties as the objects to be randomized. The instantiator will look for the smallest and largest values of transformation and custom properties. Must have the prefix `randomMin` and `randomMax `, followed by the name of relative object and be within the collection `STORMASSET_randomMin` and `STORMASSET_randomMax`. Example of name `randomMin.control`
