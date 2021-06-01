@@ -58,6 +58,9 @@ Special thanks to:
 
 [@vanessa_clf](https://itsvanessacarolina.tumblr.com/) for supporting me all this times 🦋
 
+[@_antimatt](https://twitter.com/_antimatt) for testing my addon and being a good friend  🤙
+
+[@notahazard](https://twitter.com/notahazard) for testing my addon and be best than google translate 🎌
 
 [u/DynaDynasty](https://www.reddit.com/user/DynaDynasty/) for believing in the authenticity of my coins 💰
 
@@ -66,6 +69,13 @@ Special thanks to:
 [u/Shantarli](https://www.reddit.com/user/Shantarli/) for having a good conversation about procedural stuffs 🏠 🏡 🏘
 
 [@Erisdraw3D](twitter.com/@Erisdraw3D) for inspiring me and always be cool 🐌
+
+[u/ll-ll-ll-ll-ll-ll](https://www.reddit.com/user/ll-ll-ll-ll-ll-ll) for being a beta tester and help me a lot with feedbacks 👾
+
+[u/HumanishDevil](https://www.reddit.com/user/HumanishDevil) for being a beta tester and asking me for more baked clays 🏺
+
+[u/everythingLeafwing](https://www.reddit.com/user/everythingLeafwing) for being a beta tester and talking about addons ⚙️
+
 # 
 Authored and maintained by StormTeller3D
 
